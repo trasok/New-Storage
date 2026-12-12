@@ -1,0 +1,16 @@
+[
+{
+  "modid": "newstorage",
+  "name": "New Storage",
+  "description": "A very large personal storage toggled with R. Auto-expanding pages, pinyin search, sorting, pickup interception with stored/blacklist/whitelist filters, a separate restock list, deposit filters, and per-player / per-save / global storage modes.",
+  "version": "1.0.0",
+  "mcversion": "1.6.4",
+  "url": "",
+  "updateUrl": "",
+  "authorList": [ "TraSok" ],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "parent": ""
+}
+]
